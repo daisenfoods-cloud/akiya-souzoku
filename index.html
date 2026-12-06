@@ -158,6 +158,11 @@
     margin:4px 0 0;
     text-wrap:balance;
   }
+  .block-sub{
+    margin:6px 0 0;
+    font-size:14px;
+    color:var(--ink-soft);
+  }
   .items{
     margin:18px 0 0 0;
     padding:0;
@@ -298,7 +303,7 @@
   </div>
 
   <div class="progress-bar">
-    <span class="progress-text" id="progressText">0 / 11 チェック済み</span>
+    <span class="progress-text" id="progressText">0 / 15 チェック済み</span>
     <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
   </div>
 
@@ -317,48 +322,69 @@
   <section class="block">
     <div class="block-head">
       <div class="block-num">2</div>
-      <h2 class="block-title">家族で将来の希望をすり合わせる</h2>
+      <div>
+        <h2 class="block-title">自分自身の意向を整理する</h2>
+        <p class="block-sub">家族と話し合う前に、まずは自分がどうしたいかを言葉にしておきましょう。</p>
+      </div>
     </div>
     <ul class="items">
-      <li class="item"><input type="checkbox" data-id="2-1" id="c2-1"><label class="item-text" for="c2-1">親自身が実家をどうしたいか(住み続けたい/将来売ってよい/貸してもよい)を聞いたことがある</label></li>
-      <li class="item"><input type="checkbox" data-id="2-2" id="c2-2"><label class="item-text" for="c2-2">兄弟姉妹など、他の相続人になりそうな人と実家の将来について話したことがある</label></li>
-      <li class="item"><input type="checkbox" data-id="2-3" id="c2-3"><label class="item-text" for="c2-3">「誰も住まなくなったらどうするか」について、家族の間で大きな認識のズレがない</label></li>
+      <li class="item"><input type="checkbox" data-id="2-1" id="c2-1"><label class="item-text" for="c2-1">自分自身がこの実家を将来どうしたいか(住み続けたい/売りたい/貸したい/まだ決められない)を考えたことがある</label></li>
+      <li class="item">
+        <input type="checkbox" data-id="2-2" id="c2-2">
+        <label class="item-text" for="c2-2">
+          そう思う理由や、譲れない条件を言葉にできる
+          <span class="item-note">例: 思い出の品は残したい、金銭的な負担はしたくない、管理に時間をかけられない、など。</span>
+        </label>
+      </li>
+      <li class="item"><input type="checkbox" data-id="2-3" id="c2-3"><label class="item-text" for="c2-3">自分の意向と、親や他の家族の意向が今のところ一致していそうか、ズレがありそうか、見当がついている</label></li>
     </ul>
   </section>
 
   <section class="block">
     <div class="block-head">
       <div class="block-num">3</div>
-      <h2 class="block-title">空き家のまま放置した場合のリスクを知っておく</h2>
+      <h2 class="block-title">家族で将来の希望をすり合わせる</h2>
     </div>
     <ul class="items">
-      <li class="item">
-        <input type="checkbox" data-id="3-1" id="c3-1">
-        <label class="item-text" for="c3-1">
-          空き家を放置して市区町村から「勧告」を受けると、固定資産税の軽減(住宅用地特例)が外れて税額が上がる仕組みがあることを知っている
-          <span class="item-note">令和5年12月の法改正で、以前より軽い段階の「管理不全空家」でもこの対象になるようになりました。</span>
-        </label>
-      </li>
-      <li class="item"><input type="checkbox" data-id="3-2" id="c3-2"><label class="item-text" for="c3-2">空き家の管理(草刈り・見回り・修繕など)を誰が担うのか、想定している</label></li>
+      <li class="item"><input type="checkbox" data-id="3-1" id="c3-1"><label class="item-text" for="c3-1">親自身が実家をどうしたいか(住み続けたい/将来売ってよい/貸してもよい)を聞いたことがある</label></li>
+      <li class="item"><input type="checkbox" data-id="3-2" id="c3-2"><label class="item-text" for="c3-2">兄弟姉妹など、他の相続人になりそうな人と実家の将来について話したことがある</label></li>
+      <li class="item"><input type="checkbox" data-id="3-3" id="c3-3"><label class="item-text" for="c3-3">「誰も住まなくなったらどうするか」について、家族の間で大きな認識のズレがない</label></li>
     </ul>
   </section>
 
   <section class="block">
     <div class="block-head">
       <div class="block-num">4</div>
-      <h2 class="block-title">相続後に必要な手続きの期限を知っておく</h2>
+      <h2 class="block-title">空き家のまま放置した場合のリスクを知っておく</h2>
     </div>
     <ul class="items">
       <li class="item">
         <input type="checkbox" data-id="4-1" id="c4-1">
         <label class="item-text" for="c4-1">
+          空き家を放置して市区町村から「勧告」を受けると、固定資産税の軽減(住宅用地特例)が外れて税額が上がる仕組みがあることを知っている
+          <span class="item-note">令和5年12月の法改正で、以前より軽い段階の「管理不全空家」でもこの対象になるようになりました。</span>
+        </label>
+      </li>
+      <li class="item"><input type="checkbox" data-id="4-2" id="c4-2"><label class="item-text" for="c4-2">空き家の管理(草刈り・見回り・修繕など)を誰が担うのか、想定している</label></li>
+    </ul>
+  </section>
+
+  <section class="block">
+    <div class="block-head">
+      <div class="block-num">5</div>
+      <h2 class="block-title">相続後に必要な手続きの期限を知っておく</h2>
+    </div>
+    <ul class="items">
+      <li class="item">
+        <input type="checkbox" data-id="5-1" id="c5-1">
+        <label class="item-text" for="c5-1">
           相続で不動産を取得した場合、名義変更(相続登記)には期限があり、知った日から3年以内に申請が必要なことを知っている
           <span class="item-note">令和6年4月から義務化されています。正当な理由なく期限を過ぎると過料の対象になり得ます。</span>
         </label>
       </li>
       <li class="item">
-        <input type="checkbox" data-id="4-2" id="c4-2">
-        <label class="item-text" for="c4-2">
+        <input type="checkbox" data-id="5-2" id="c5-2">
+        <label class="item-text" for="c5-2">
           実家を将来売却する可能性がある場合、「相続空き家の3,000万円特別控除」という制度があり、建築時期などの条件で使えるかどうかが変わることを知っている
           <span class="item-note">昭和56年5月31日以前に建てられた家が主な対象です。実家が当てはまるか、今のうちに確認しておくと後で慌てません。</span>
         </label>
@@ -368,12 +394,12 @@
 
   <section class="block">
     <div class="block-head">
-      <div class="block-num">5</div>
+      <div class="block-num">6</div>
       <h2 class="block-title">誰に相談すればいいかを整理しておく</h2>
     </div>
     <ul class="items">
-      <li class="item"><input type="checkbox" data-id="5-1" id="c5-1"><label class="item-text" for="c5-1">相談する内容によって専門家が分かれることを知っている</label></li>
-      <li class="item"><input type="checkbox" data-id="5-2" id="c5-2"><label class="item-text" for="c5-2">何から相談すればいいか分からない場合は、状況を整理してから専門家に相談する、という進め方があることを知っている</label></li>
+      <li class="item"><input type="checkbox" data-id="6-1" id="c6-1"><label class="item-text" for="c6-1">相談する内容によって専門家が分かれることを知っている</label></li>
+      <li class="item"><input type="checkbox" data-id="6-2" id="c6-2"><label class="item-text" for="c6-2">何から相談すればいいか分からない場合は、状況を整理してから専門家に相談する、という進め方があることを知っている</label></li>
     </ul>
     <table class="who-to-ask">
       <tr><th>相談したいこと</th><th>主な相談先</th></tr>
@@ -383,6 +409,10 @@
       <tr><td>売却・活用・実家の価値</td><td>不動産会社(宅建業者)</td></tr>
     </table>
     <div class="callout">まだ何も決まっていなくても大丈夫です。まずは今の状況を整理するところから始められます。</div>
+    <div class="callout" style="margin-top:12px;">
+      「何もしないとどうなるか」「売却するにもいろんなやり方があること」を詳しく知りたい方は<br>
+      <a href="sentakushi-guide.html" style="color:var(--accent);font-weight:700;">→ 空き家、処分の選択肢ガイドを見る</a>
+    </div>
   </section>
 
   <div class="disclaimer">
@@ -398,7 +428,7 @@
 
 <script>
 (function(){
-  var STORAGE_KEY = 'jikka-jimai-checklist-v1';
+  var STORAGE_KEY = 'jikka-jimai-checklist-v2';
   var state = {};
   try {
     var raw = localStorage.getItem(STORAGE_KEY);

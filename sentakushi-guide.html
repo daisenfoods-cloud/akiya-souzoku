@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>実家じまいノート | 空き家、処分の選択肢ガイド</title>
+<meta name="description" content="実家の空き家を何もせず放置した場合のリスクと、売却する場合の具体的な選択肢(現状のまま/リフォーム/解体/建て替え/駐車場活用)を整理したガイドです。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F3F4EC;
+    --paper-card:#FFFFFF;
+    --ink:#2B2A22;
+    --ink-soft:#5B5A4E;
+    --line:#DEDBC9;
+    --accent:#4B6B58;
+    --accent-soft:#E7EEE7;
+    --accent-ink:#FFFFFF;
+    --warm:#A9764B;
+    --warm-soft:#F3E9DE;
+    --danger:#9C4A3C;
+    --danger-soft:#F6E8E4;
+    --own:#3F6B4E;
+    --own-bg:#E4EFE6;
+    --refer:#6B5B3F;
+    --refer-bg:#F1EADF;
+    --shadow: 0 1px 2px rgba(43,42,34,0.05), 0 6px 18px rgba(43,42,34,0.06);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+    line-height:1.9;
+    font-size:17px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:720px;margin:0 auto;padding:0 20px;}
+
+  header{padding:28px 0 0;}
+  .brand{
+    display:flex;align-items:center;gap:10px;
+    font-weight:900;font-size:19px;color:var(--accent);letter-spacing:0.02em;
+    text-decoration:none;
+  }
+  .brand-mark{
+    width:34px;height:34px;border-radius:9px;background:var(--accent);color:#fff;
+    display:flex;align-items:center;justify-content:center;font-size:17px;flex:0 0 auto;
+  }
+  .back-link{
+    display:inline-block;margin-top:14px;font-size:13.5px;color:var(--ink-soft);text-decoration:none;
+  }
+  .back-link:hover{color:var(--accent);}
+
+  .hero{padding:28px 0 8px;}
+  .eyebrow{
+    display:inline-block;background:var(--accent-soft);color:var(--accent);
+    font-weight:700;font-size:13px;padding:5px 14px;border-radius:99px;letter-spacing:0.03em;
+  }
+  h1{
+    font-size:clamp(24px,5vw,30px);line-height:1.5;font-weight:900;margin:18px 0 0;text-wrap:balance;
+  }
+  .lede{margin:18px 0 0;color:var(--ink-soft);font-size:16px;}
+  .lede p{margin:0 0 12px;}
+  .lede p:last-child{margin-bottom:0;}
+
+  .section-head{margin:44px 0 18px;}
+  .section-eyebrow{
+    font-family:inherit;font-weight:700;font-size:13px;color:var(--ink-soft);
+    text-transform:none;letter-spacing:0.03em;
+  }
+  h2{font-size:21px;font-weight:900;margin:6px 0 0;text-wrap:balance;}
+  .section-desc{margin:8px 0 0;font-size:14.5px;color:var(--ink-soft);}
+
+  .risk-card{
+    margin-top:14px;background:var(--paper-card);border:1px solid var(--line);
+    border-left:4px solid var(--danger);border-radius:0 12px 12px 0;padding:18px 20px;box-shadow:var(--shadow);
+  }
+  .risk-title{font-weight:700;font-size:15.5px;display:flex;align-items:center;gap:8px;}
+  .risk-badge{
+    flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--danger-soft);color:var(--danger);
+    font-size:12px;font-weight:900;display:flex;align-items:center;justify-content:center;
+  }
+  .risk-body{margin-top:8px;font-size:14.5px;color:var(--ink-soft);}
+  .risk-body .figure{color:var(--ink);font-weight:700;}
+
+  .option-card{
+    margin-top:16px;background:var(--paper-card);border:1px solid var(--line);
+    border-radius:14px;padding:20px 22px;box-shadow:var(--shadow);
+  }
+  .option-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;}
+  .option-title{font-weight:700;font-size:17px;}
+  .tag{
+    flex:0 0 auto;font-size:12px;font-weight:700;padding:4px 12px;border-radius:99px;white-space:nowrap;
+  }
+  .tag.own{background:var(--own-bg);color:var(--own);}
+  .tag.refer{background:var(--refer-bg);color:var(--refer);}
+  .option-desc{margin-top:8px;font-size:14.5px;color:var(--ink-soft);}
+  .option-note{
+    margin-top:10px;font-size:13.5px;background:var(--warm-soft);border-left:3px solid var(--warm);
+    border-radius:0 8px 8px 0;padding:10px 14px;color:var(--ink);
+  }
+
+  .mini-list{margin:8px 0 0;padding-left:20px;font-size:14.5px;color:var(--ink-soft);}
+  .mini-list li{margin-bottom:4px;}
+
+  .disclaimer{
+    margin-top:44px;background:var(--accent-soft);border-radius:14px;padding:20px 22px;
+    font-size:13.5px;color:var(--ink-soft);line-height:1.8;
+  }
+  .disclaimer strong{color:var(--ink);}
+
+  footer{margin:48px 0 60px;text-align:center;color:var(--ink-soft);font-size:13px;}
+
+  @media (max-width:480px){
+    body{font-size:16px;}
+    .option-card,.risk-card{padding:16px 18px;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <a class="brand" href="index.html">
+      <span class="brand-mark" aria-hidden="true">家</span>
+      実家じまいノート
+    </a>
+  </header>
+
+  <div class="hero">
+    <span class="eyebrow">選択肢を知る</span>
+    <h1>空き家、処分の選択肢ガイド</h1>
+    <div class="lede">
+      <p>「何もしない」のも一つの選択ですが、それにはそれなりのリスクがあります。また「売却する」と決めても、実はいくつものやり方があります。</p>
+      <p>まずは放っておいた場合に何が起きうるかを知り、そのうえで売却の具体的な選択肢を比べてみましょう。</p>
+    </div>
+    <a class="back-link" href="index.html">← チェックリストに戻る</a>
+  </div>
+
+  <div class="section-head">
+    <div class="section-eyebrow">1</div>
+    <h2>何もしないとどうなるか</h2>
+    <p class="section-desc">すぐに何かを決める必要はありませんが、放置することで起きうることは知っておきましょう。</p>
+  </div>
+
+  <div class="risk-card">
+    <div class="risk-title"><span class="risk-badge">1</span>固定資産税が上がることがある</div>
+    <div class="risk-body">空き家を放置して市区町村から「勧告」を受けると、その年度から固定資産税の住宅用地特例が外れます。<span class="figure">小規模住宅用地では税額が最大6倍程度</span>になると紹介されることが多い制度です。令和5年12月の法改正で、以前より軽い段階の「管理不全空家」でもこの対象になるようになりました。</div>
+  </div>
+
+  <div class="risk-card">
+    <div class="risk-title"><span class="risk-badge">2</span>行政指導が進み、最終的に強制的に解体されることがある</div>
+    <div class="risk-body">
+      改善されない状態が続くと、「助言・指導」→「勧告」→「命令」→「行政代執行」という順で手続きが進みます。命令に従わない場合は<span class="figure">50万円以下の過料</span>の対象になるとされ、それでも改善されなければ、自治体が解体を代わりに行い、<span class="figure">解体費用(目安として木造一戸建てで数十万円〜数百万円程度)は所有者に請求</span>されます。
+      <div class="option-note">ここで紹介した金額や期間は不動産会社等の解説記事を基にした目安であり、自治体や個別の状況によって異なります。正確な内容は各自治体の空き家対策窓口にご確認ください。</div>
+    </div>
+  </div>
+
+  <div class="risk-card">
+    <div class="risk-title"><span class="risk-badge">3</span>倒壊などで誰かに損害を与えると、所有者が賠償責任を負う</div>
+    <div class="risk-body">民法717条により、建物に本来備わっているべき安全性が欠けている状態(瓦の落下、塀の傾き、老朽化した柱など)で誰かに怪我をさせたり、近隣の建物や車を壊したりした場合、所有者が損害賠償責任を負うとされています。「遠方に住んでいて知らなかった」「定期的に見に行けなかった」は、所有者の責任を免れる理由にはならないとされています。地震や台風がきっかけであっても、老朽化が原因と判断されれば責任を問われることがあります。</div>
+  </div>
+
+  <div class="section-head">
+    <div class="section-eyebrow">2</div>
+    <h2>売却する場合の選択肢</h2>
+    <p class="section-desc">「売却する」と決めても、実はやり方がいくつかあります。それぞれ、対応する業者が変わります。</p>
+  </div>
+
+  <div class="option-card">
+    <div class="option-top">
+      <div class="option-title">① 現状のまま売却する</div>
+      <span class="tag own">こちらで直接対応</span>
+    </div>
+    <div class="option-desc">古家付きのまま、今の状態で売りに出す方法です。追加の費用や手間がかからず、一番早く動ける選択肢です。買主側がリフォームや解体を前提に検討することが多くなります。</div>
+  </div>
+
+  <div class="option-card">
+    <div class="option-top">
+      <div class="option-title">② リフォームしてから売却する</div>
+      <span class="tag refer">提携のリフォーム会社をご紹介</span>
+    </div>
+    <div class="option-desc">水回りや内装を直してから売りに出す方法です。見た目や使い勝手は良くなりますが、リフォーム費用をかけた分、売却額に上乗せできるとは限らない点に注意が必要です。</div>
+  </div>
+
+  <div class="option-card">
+    <div class="option-top">
+      <div class="option-title">③ 解体して更地にしてから売却する</div>
+      <span class="tag refer">提携の解体業者をご紹介</span>
+    </div>
+    <div class="option-desc">老朽化が進んでいる場合などに選ばれる方法です。更地の方が買い手がつきやすいこともありますが、解体した翌年度から固定資産税の住宅用地特例が外れ、税額が上がる点は知っておく必要があります。</div>
+  </div>
+
+  <div class="option-card">
+    <div class="option-top">
+      <div class="option-title">④ 建て替えてから売却する</div>
+      <span class="tag refer">提携の建築会社をご紹介</span>
+    </div>
+    <div class="option-desc">新築として売る方法です。費用が大きくかかるため、その地域で新築がいくらで売れるかを見極めたうえで判断する必要があります。</div>
+  </div>
+
+  <div class="option-card">
+    <div class="option-top">
+      <div class="option-title">⑤ 一時的に駐車場として活用しながら時期を待つ</div>
+      <span class="tag refer">提携の駐車場運営会社等をご紹介</span>
+    </div>
+    <div class="option-desc">すぐに売らず、収益を得ながら売却のタイミングを待つ方法です。</div>
+    <div class="option-note">よく「駐車場にすると節税になる」と言われますが、固定資産税については住宅用地特例が戻るわけではなく、更地のままと同じ税額になります(節税効果はありません)。相続税については、きちんと舗装やコインパーキング設備を整えた事業用の駐車場であれば評価を下げられる制度がありますが、平成30年度の改正で「相続開始前3年以内に始めた貸付事業」は対象外とされているため、直前に駐車場にしても使えない点に注意が必要です。</div>
+  </div>
+
+  <div class="section-head">
+    <div class="section-eyebrow">3</div>
+    <h2>売却しない場合の選択肢(参考)</h2>
+    <p class="section-desc">売却以外の道も、簡単に触れておきます。</p>
+  </div>
+  <ul class="mini-list">
+    <li>賃貸に出す(管理やリフォームの手間・費用がかかります)</li>
+    <li>自分や家族が使う(住む、物置として使う、週末だけ使う、など)</li>
+    <li>自治体の空き家バンクに登録する(地域によっては利用者とのマッチングを自治体が仲介してくれます)</li>
+  </ul>
+
+  <div class="disclaimer">
+    <strong>このガイドについて</strong><br>
+    このガイドは一般的な情報を整理したものであり、個別の税務・法的な判断を行うものではありません。制度の詳細や金額の目安は自治体や個別の事情によって異なります。具体的な判断は、税理士・司法書士・弁護士・解体業者・リフォーム会社などの専門家にご確認ください。
+  </div>
+
+  <footer>
+    <a class="back-link" href="index.html">← チェックリストに戻る</a>
+  </footer>
+
+</div>
+</body>
+</html>
